@@ -9,18 +9,18 @@ jobs:
   pre-commit:
     permissions:
       contents: read
-    uses: radiorabe/actions/.github/workflows/test-pre-commit.yaml@9d40a934aae300f2fa9a962b8d19e0f093c83a3a # v0.45.2
+    uses: radiorabe/actions/.github/workflows/test-pre-commit.yaml@78c10a0336c51a70e9caa11a9ff877ea8b65d72d # v0.45.3
   python-poetry:
     permissions:
       contents: read
-    uses: radiorabe/actions/.github/workflows/test-python-poetry.yaml@9d40a934aae300f2fa9a962b8d19e0f093c83a3a # v0.45.2
+    uses: radiorabe/actions/.github/workflows/test-python-poetry.yaml@78c10a0336c51a70e9caa11a9ff877ea8b65d72d # v0.45.3
     with:
       version: '3.12'
   github-actions:
     permissions:
       contents: read
       security-events: write # so zizmor can publish results to the Security tab
-    uses: radiorabe/actions/.github/workflows/test-github-actions.yaml@9d40a934aae300f2fa9a962b8d19e0f093c83a3a # v0.45.2
+    uses: radiorabe/actions/.github/workflows/test-github-actions.yaml@78c10a0336c51a70e9caa11a9ff877ea8b65d72d # v0.45.3
   helm-chart:
     name: Test Helm Chart
     runs-on: ubuntu-latest
