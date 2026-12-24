@@ -12,6 +12,6 @@ jobs:
   semantic-release:
     permissions:
       contents: read
-    uses: radiorabe/actions/.github/workflows/semantic-release.yaml@9d40a934aae300f2fa9a962b8d19e0f093c83a3a # v0.45.2
+    uses: radiorabe/actions/.github/workflows/semantic-release.yaml@78c10a0336c51a70e9caa11a9ff877ea8b65d72d # v0.45.3
     secrets:
       RABE_ITREAKTION_GITHUB_TOKEN: ${{ secrets.RABE_ITREAKTION_GITHUB_TOKEN }}
